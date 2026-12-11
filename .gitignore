@@ -1,0 +1,8 @@
+bin/
+obj/
+out/
+appsettings.*.json
+*.user
+/.vs/SqlServerMcp.slnx/v18/.suo
+/.vs/SqlServerMcp.slnx/v18/DocumentLayout.json
+/src/SqlServerMcp/.vs/SqlServerMcp.slnx/FileContentIndex/d88a6da8-8966-4a6f-8542-123929fcd898.vsidx
